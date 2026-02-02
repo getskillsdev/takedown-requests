@@ -1,0 +1,27 @@
+name: Takedown Request
+description: Request removal of your repo from the getskills.dev index
+title: "Takedown: "
+labels: ["takedown"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL
+      description: The GitHub repo you want removed
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason (optional)
+      description: Why you'd like your repo removed
+    validations:
+      required: false
+  - type: input
+    id: email
+    attributes:
+      label: Contact email (optional)
+      description: In case we need to follow up
+    validations:
+      required: false
