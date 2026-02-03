@@ -1,0 +1,45 @@
+name: Copyright / DMCA Request
+description: Report content that infringes your copyright
+title: "Copyright: "
+labels: ["copyright"]
+body:
+  - type: dropdown
+    id: website
+    attributes:
+      label: Website
+      description: Which site has the content?
+      options:
+        - getskills.dev
+        - skillsweekly.com
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL of infringing content
+      description: The specific page or image URL
+      placeholder: https://getskills.dev/blog/example
+    validations:
+      required: true
+  - type: textarea
+    id: copyrighted-work
+    attributes:
+      label: Copyrighted work
+      description: Describe the original work being infringed (include link if available)
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: Good faith statement
+      description: "Confirm: I have a good faith belief that use of the material is not authorized by the copyright owner, its agent, or the law."
+      value: "I have a good faith belief that use of the material is not authorized by the copyright owner, its agent, or the law."
+    validations:
+      required: true
+  - type: input
+    id: email
+    attributes:
+      label: Contact email
+      description: For follow-up communication
+    validations:
+      required: true
